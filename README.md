@@ -1,6 +1,6 @@
-# Localia — Template site plombier
+# Thibaut Marie — Template site plombier
 
-Template de démonstration pour artisan plombier, conçu par Localia.
+Template de démonstration pour artisan plombier, conçu par Thibaut Marie.
 
 Il met en avant deux objectifs : être trouvé sur Google localement et transformer les visiteurs en appels ou demandes de devis.
 
